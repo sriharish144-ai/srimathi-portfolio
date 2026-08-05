@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="S. SRIMATHI - B.E. Computer Science Engineering Student & Aspiring Software Developer Portfolio. Apollo Engineering College (CGPA 8.0). Explore skills, projects, and certifications.">
+  <meta name="keywords" content="S Srimathi, Portfolio, Software Developer, Web Developer, Computer Science, Apollo Engineering College, HTML, CSS, JavaScript, Python, Java">
+  <meta name="author" content="S. SRIMATHI">
+
+  <!-- OpenGraph / Social Sharing Meta Tags -->
+  <meta property="og:title" content="S. SRIMATHI | Software Developer & Computer Science Engineer">
+  <meta property="og:description" content="Personal Portfolio of S. SRIMATHI - B.E. CSE Student at Apollo Engineering College (CGPA 8.0).">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/profile.jpg">
+
+  <title>S. SRIMATHI | Personal Portfolio & Software Developer</title>
+
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Background Ambient Lights -->
+  <div class="bg-glow-blob-1"></div>
+  <div class="bg-glow-blob-2"></div>
+
+  <!-- NAVIGATION BAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo">
+        <i class="fas fa-terminal"></i> S.<span>SRIMATHI</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Theme">
+          <i class="fas fa-sun"></i>
+        </button>
+        <button onclick="downloadResume()" class="btn btn-primary btn-sm">
+          <i class="fas fa-download"></i> Resume
+        </button>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Open Navigation Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="hero-badge-pulse"></span>
+          <span>Open to Software Developer Internships & Full-Time Roles</span>
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I'm <br>
+          <span class="gradient-text">S. SRIMATHI</span>
+        </h1>
+
+        <div class="hero-tagline-wrapper">
+          <span class="hero-tagline" id="typewriter-text"></span>
+          <span class="typewriter-cursor"></span>
+        </div>
+
+        <p class="hero-description">
+          B.E. Computer Science Engineering student at Apollo Engineering College with a CGPA of 8.0. Passionate about building modern web applications, scalable software solutions, and continuous technical growth.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-rocket"></i> View My Projects
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <i class="fas fa-paper-plane"></i> Contact Me
+          </a>
+          <button onclick="downloadResume()" class="btn btn-outline">
+            <i class="fas fa-file-pdf"></i> Download Resume
+          </button>
+        </div>
+
+        <div class="hero-stats-row">
+          <div class="stat-item">
+            <h4>8.0</h4>
+            <p>CGPA in B.E. CSE</p>
+          </div>
+          <div class="stat-item">
+            <h4>2+</h4>
+            <p>Key Projects Built</p>
+          </div>
+          <div class="stat-item">
+            <h4>2</h4>
+            <p>Web Certifications</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <div class="hero-avatar-card">
+          <img src="assets/profile.jpg" alt="S. SRIMATHI - Software Developer" class="hero-avatar-img">
+          
+          <div class="hero-floating-badge badge-top-right">
+            <div class="floating-badge-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="floating-badge-text">
+              <h5>Apollo Eng. College</h5>
+              <p>B.E. CSE | 8.0 CGPA</p>
+            </div>
+          </div>
+
+          <div class="hero-floating-badge badge-bottom-left">
+            <div class="floating-badge-icon">
+              <i class="fas fa-code"></i>
+            </div>
+            <div class="floating-badge-text">
+              <h5>Full-Stack Enthusiast</h5>
+              <p>HTML • CSS • JS • Python</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME SECTION -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">// Get To Know Me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Welcome to my portfolio! I am <strong>S. SRIMATHI</strong>, a dedicated <strong>Computer Science Engineering student</strong> at Apollo Engineering College, Chennai. With an academic record of <strong>8.0 CGPA</strong>, I have developed a solid foundation in core computer science principles, software development methodologies, and web engineering.
+          </p>
+          <div class="highlight-box">
+            <i class="fas fa-quote-left" style="color: var(--accent-blue); margin-right: 0.5rem;"></i>
+            "Driven by a strong curiosity for web technologies, algorithm design, and creating impactful user experiences that bridge complex logic with seamless interfaces."
+          </div>
+          <p>
+            My technical focus encompasses programming in languages like <strong>C, C++, Java, and Python</strong>, along with crafting interactive web applications using <strong>HTML, CSS, JavaScript, and MySQL</strong>. I take pride in writing clean, efficient code and am constantly exploring modern web frameworks and developer workflows.
+          </p>
+        </div>
+
+        <div class="about-highlights-grid">
+          <div class="glass-card highlight-card">
+            <div class="highlight-card-icon">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <h4>Web Development</h4>
+            <p>Designing responsive, user-friendly interfaces with semantic HTML, CSS3, and JavaScript.</p>
+          </div>
+
+          <div class="glass-card highlight-card">
+            <div class="highlight-card-icon">
+              <i class="fas fa-brain"></i>
+            </div>
+            <h4>Problem Solving</h4>
+            <p>Applying data structures, algorithm logic, and analytical thinking to solve real-world problems.</p>
+          </div>
+
+          <div class="glass-card highlight-card">
+            <div class="highlight-card-icon">
+              <i class="fas fa-database"></i>
+            </div>
+            <h4>Database Systems</h4>
+            <p>Structuring, querying, and managing relational databases with SQL and MySQL.</p>
+          </div>
+
+          <div class="glass-card highlight-card">
+            <div class="highlight-card-icon">
+              <i class="fas fa-seedling"></i>
+            </div>
+            <h4>Continuous Learning</h4>
+            <p>Eager to adopt emerging software tools, frameworks, and developer best practices.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNICAL SKILLS SECTION -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">// Technical Toolkit</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      </div>
+
+      <div class="skills-tabs-container">
+        <!-- Programming Languages -->
+        <div class="skills-category-group">
+          <h3 class="category-title"><i class="fas fa-code"></i> Programming Languages</h3>
+          <div class="skills-cards-grid">
+            <div class="glass-card skill-card">
+              <div class="skill-icon-wrap"><i class="fab fa-c"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">C Language</div>
+                <div class="skill-level">Core Logic & Memory</div>
+                <div class="skill-bar-container"><div class="skill-bar-fill" data-level="85%"></div></div>
+              </div>
+            </div>
+
+            <div class="glass-card skill-card">
+              <div class="skill-icon-wrap"><i class="fas fa-code-branch"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">C++</div>
+                <div class="skill-level">OOP & Data Structures</div>
+                <div class="skill-bar-container"><div class="skill-bar-fill" data-level="80%"></div></div>
+              </div>
+            </div>
+
+            <div class="glass-card skill-card">
+              <div class="skill-icon-wrap"><i class="fab fa-java"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">Java</div>
+                <div class="skill-level">Object-Oriented Programming</div>
+                <div class="skill-bar-container"><div class="skill-bar-fill" data-level="85%"></div></div>
+              </div>
+            </div>
+
+            <div class="glass-card skill-card">
+              <div class="skill-icon-wrap"><i class="fab fa-python"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">Python</div>
+                <div class="skill-level">Scripting & Logic</div>
+                <div class="skill-bar-container"><div class="skill-bar-fill" data-level="85%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Web Technologies -->
+        <div class="skills-category-group">
+          <h3 class="category-title"><i class="fas fa-globe"></i> Web Technologies</h3>
+          <div class="skills-cards-grid">
+            <div class="glass-card skill-card">
+              <div class="skill-icon-wrap"><i class="fab fa-html5"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">HTML5</div>
+                <div class="skill-level">Semantic & SEO Markup</div>
+                <div class="skill-bar-container"><div class="skill-bar-fill" data-level="95%"></div></div>
+              </div>
+            </div>
+
+            <div class="glass-card skill-card">
+              <div class="skill-icon-wrap"><i class="fab fa-css3-alt"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">CSS3 / Styling</div>
+                <div class="skill-level">Flexbox, Grid & Glassmorphism</div>
+                <div class="skill-bar-container"><div class="skill-bar-fill" data-level="90%"></div></div>
+              </div>
+            </div>
+
+            <div class="glass-card skill-card">
+              <div class="skill-icon-wrap"><i class="fab fa-js"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">JavaScript</div>
+                <div class="skill-level">ES6+, DOM & Interactivity</div>
+                <div class="skill-bar-container"><div class="skill-bar-fill" data-level="88%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Databases & Developer Tools -->
+        <div class="skills-category-group">
+          <h3 class="category-title"><i class="fas fa-tools"></i> Databases & Developer Tools</h3>
+          <div class="skills-cards-grid">
+            <div class="glass-card skill-card">
+              <div class="skill-icon-wrap"><i class="fas fa-database"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">SQL / MySQL</div>
+                <div class="skill-level">Relational Data & Queries</div>
+                <div class="skill-bar-container"><div class="skill-bar-fill" data-level="85%"></div></div>
+              </div>
+            </div>
+
+            <div class="glass-card skill-card">
+              <div class="skill-icon-wrap"><i class="fab fa-git-alt"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">Git & GitHub</div>
+                <div class="skill-level">Version Control Workflow</div>
+                <div class="skill-bar-container"><div class="skill-bar-fill" data-level="82%"></div></div>
+              </div>
+            </div>
+
+            <div class="glass-card skill-card">
+              <div class="skill-icon-wrap"><i class="fas fa-laptop-code"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">VS Code</div>
+                <div class="skill-level">Primary Code Editor</div>
+                <div class="skill-bar-container"><div class="skill-bar-fill" data-level="95%"></div></div>
+              </div>
+            </div>
+
+            <div class="glass-card skill-card">
+              <div class="skill-icon-wrap"><i class="fas fa-file-word"></i></div>
+              <div class="skill-info">
+                <div class="skill-name">MS Office</div>
+                <div class="skill-level">Documentation & Presentations</div>
+                <div class="skill-bar-container"><div class="skill-bar-fill" data-level="90%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">// Featured Works</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: Student Performance Dashboard -->
+        <div class="glass-card project-card">
+          <div class="project-image-wrap">
+            <img src="assets/student-dashboard.jpg" alt="Student Performance Dashboard" class="project-img">
+            <div class="project-overlay">
+              <div class="project-overlay-actions">
+                <button onclick="openProjectModal('project1')" class="btn btn-primary btn-sm">
+                  <i class="fas fa-eye"></i> Quick View
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-content">
+            <span class="project-category">Full-Stack Web App</span>
+            <h3 class="project-title">Student Performance Dashboard</h3>
+            <p class="project-description">
+              An interactive web application built to analyze and visualize student academic metrics, subject-wise marks distribution, attendance records, and performance progression.
+            </p>
+
+            <div class="project-tech-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">SQL/MySQL</span>
+              <span class="tech-tag">Charts</span>
+            </div>
+
+            <div class="project-footer">
+              <span class="project-link-btn" onclick="openProjectModal('project1')">
+                View Project Details <i class="fas fa-arrow-right"></i>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: E-Commerce Admin Dashboard -->
+        <div class="glass-card project-card">
+          <div class="project-image-wrap">
+            <img src="assets/ecommerce-admin.jpg" alt="E-Commerce Admin Dashboard" class="project-img">
+            <div class="project-overlay">
+              <div class="project-overlay-actions">
+                <button onclick="openProjectModal('project2')" class="btn btn-primary btn-sm">
+                  <i class="fas fa-eye"></i> Quick View
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-content">
+            <span class="project-category">Web Application</span>
+            <h3 class="project-title">E-Commerce Admin Dashboard</h3>
+            <p class="project-description">
+              A responsive administrative portal featuring order tracking, sales analytics, product inventory management, user controls, and dark theme glassmorphism UI.
+            </p>
+
+            <div class="project-tech-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">Git</span>
+            </div>
+
+            <div class="project-footer">
+              <span class="project-link-btn" onclick="openProjectModal('project2')">
+                View Project Details <i class="fas fa-arrow-right"></i>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION & CERTIFICATIONS SECTION -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="education-cert-grid">
+        <!-- Education Timeline -->
+        <div>
+          <div style="margin-bottom: 2rem;">
+            <span class="section-subtitle">// Academic Journey</span>
+            <h2 class="section-title">Education <span class="gradient-text">Timeline</span></h2>
+          </div>
+
+          <div class="timeline-container">
+            <!-- College -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="glass-card timeline-card">
+                <div class="timeline-period">2022 - 2026 (Pursuing)</div>
+                <h3 class="timeline-title">B.E. Computer Science Engineering</h3>
+                <p class="timeline-institution">Apollo Engineering College, Chennai</p>
+                <div class="timeline-badge">CGPA: 8.0 / 10.0</div>
+              </div>
+            </div>
+
+            <!-- HSC -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="glass-card timeline-card">
+                <div class="timeline-period">Higher Secondary Schooling</div>
+                <h3 class="timeline-title">Higher Secondary Certificate (HSC)</h3>
+                <p class="timeline-institution">State Board of Education</p>
+                <div class="timeline-badge">Score: 80%</div>
+              </div>
+            </div>
+
+            <!-- SSLC -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="glass-card timeline-card">
+                <div class="timeline-period">Secondary Schooling</div>
+                <h3 class="timeline-title">SSLC (Class 10th)</h3>
+                <p class="timeline-institution">State Board of Education</p>
+                <div class="timeline-badge">Score: 90%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div id="certifications">
+          <div style="margin-bottom: 2rem;">
+            <span class="section-subtitle">// Accomplishments</span>
+            <h2 class="section-title">My <span class="gradient-text">Certifications</span></h2>
+          </div>
+
+          <div class="cert-cards-list">
+            <div class="glass-card cert-card">
+              <div class="cert-badge-icon">
+                <i class="fas fa-award"></i>
+              </div>
+              <div class="cert-info">
+                <h4>Tech Vedhu Web Development</h4>
+                <p>Comprehensive training on modern web development practices, front-end design, and full-stack workflow.</p>
+                <span class="cert-verified"><i class="fas fa-check-circle"></i> Verified Certification</span>
+              </div>
+            </div>
+
+            <div class="glass-card cert-card">
+              <div class="cert-badge-icon">
+                <i class="fas fa-certificate"></i>
+              </div>
+              <div class="cert-info">
+                <h4>IBM Web Development Certification</h4>
+                <p>Foundations of web software engineering, application architecture, and web standard methodologies.</p>
+                <span class="cert-verified"><i class="fas fa-check-circle"></i> Verified Certification</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME BANNER SECTION -->
+  <section class="section">
+    <div class="container">
+      <div class="resume-banner">
+        <h2 class="resume-banner-title">Interested in Hiring or Collaborating?</h2>
+        <p class="resume-banner-desc">
+          Download my updated ATS-compliant resume to review my academic record, project experience, and technical capabilities in detail.
+        </p>
+        <div class="resume-actions">
+          <button onclick="downloadResume()" class="btn btn-primary">
+            <i class="fas fa-download"></i> Download Resume (PDF)
+          </button>
+          <a href="#contact" class="btn btn-secondary">
+            <i class="fas fa-envelope"></i> Send Direct Message
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">// Get In Touch</span>
+        <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info Cards -->
+        <div class="contact-info-list">
+          <div class="glass-card contact-info-card">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-details">
+              <h5>Email Address</h5>
+              <a href="mailto:srimathi.s@apolloengineering.ac.in">srimathi.s@apolloengineering.ac.in</a>
+            </div>
+          </div>
+
+          <div class="glass-card contact-info-card">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div class="contact-details">
+              <h5>Phone Number</h5>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+
+          <div class="glass-card contact-info-card">
+            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div class="contact-details">
+              <h5>LinkedIn Profile</h5>
+              <a href="https://linkedin.com/in/srimathi-s" target="_blank">linkedin.com/in/srimathi-s</a>
+            </div>
+          </div>
+
+          <div class="glass-card contact-info-card">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div class="contact-details">
+              <h5>GitHub Repository</h5>
+              <a href="https://github.com/Srimathi-S" target="_blank">github.com/Srimathi-S</a>
+            </div>
+          </div>
+
+          <div class="glass-card contact-info-card">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-details">
+              <h5>Location</h5>
+              <p>Chennai, Tamil Nadu, India</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Contact Form -->
+        <div class="glass-card contact-form">
+          <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem; color: var(--text-primary);">Send Me a Message</h3>
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="form-name" class="form-label">Your Full Name *</label>
+              <input type="text" id="form-name" class="form-input" placeholder="e.g. Rahul Sharma" required>
+            </div>
+
+            <div class="form-group">
+              <label for="form-email" class="form-label">Your Email Address *</label>
+              <input type="email" id="form-email" class="form-input" placeholder="e.g. rahul@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="form-subject" class="form-label">Subject</label>
+              <input type="text" id="form-subject" class="form-input" placeholder="Opportunity / Project Inquiry">
+            </div>
+
+            <div class="form-group">
+              <label for="form-message" class="form-label">Your Message *</label>
+              <textarea id="form-message" class="form-textarea" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>S.<span>SRIMATHI</span></h3>
+          <p>
+            B.E. Computer Science Engineering student dedicated to crafting responsive web applications, problem-solving, and continuous learning.
+          </p>
+          <div class="social-icons-row">
+            <a href="https://github.com/Srimathi-S" target="_blank" class="social-icon-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/srimathi-s" target="_blank" class="social-icon-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:srimathi.s@apolloengineering.ac.in" class="social-icon-btn" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-links-title">Quick Links</h4>
+          <div class="footer-links-list">
+            <a href="#hero">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#skills">Technical Skills</a>
+            <a href="#projects">Featured Projects</a>
+            <a href="#education">Education & Certifications</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-links-title">Contact</h4>
+          <div class="footer-links-list">
+            <a href="mailto:srimathi.s@apolloengineering.ac.in">srimathi.s@apolloengineering.ac.in</a>
+            <a href="tel:+919876543210">+91 98765 43210</a>
+            <span>Apollo Engineering College</span>
+            <span>Chennai, Tamil Nadu</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 S. SRIMATHI. All Rights Reserved. Designed for Software Engineering Applications.</p>
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="back-to-top" aria-label="Back to Top">
+          <i class="fas fa-chevron-up"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT PREVIEW MODAL -->
+  <div class="modal-overlay" id="project-modal">
+    <div class="modal-container">
+      <button class="modal-close-btn" onclick="closeModal()" aria-label="Close Modal"><i class="fas fa-times"></i></button>
+      <div id="modal-content-wrapper"></div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
